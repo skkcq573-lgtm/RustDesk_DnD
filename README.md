@@ -1,0 +1,2 @@
+# RustDesk_DnD
+RustDeskでリモートする側PCで起動しておくと
